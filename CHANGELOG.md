@@ -1,6 +1,14 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [b0a28f8] Merge pull request #33 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [b0a28f8] Merge pull request #33 from redBorder/improvement/#27292_remove_consul
+    - [252516a] Remove consul dependencies
+
 ## 1.0.10
 
   - manegron
