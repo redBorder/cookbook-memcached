@@ -1,6 +1,14 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [e88cdc2] Merge pull request #34 from redBorder/improvement/restart_on_failure
+  - manegron
+    - [e88cdc2] Merge pull request #34 from redBorder/improvement/restart_on_failure
+    - [65e7a80] Restart memcached when it dies
+
 ## 2.0.0
 
   - Miguel Negrón
