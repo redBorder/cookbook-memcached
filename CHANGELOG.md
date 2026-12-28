@@ -1,6 +1,13 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.2
+
+  - Miguel Negrón
+    - [d9f7bf3] Merge pull request #35 from redBorder/feature/sbom
+  - manegron
+    - [d9f7bf3] Generate the SBOM and the vulnerability report of each release
+
 ## 2.0.1
 
   - Miguel Negrón
