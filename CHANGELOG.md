@@ -1,6 +1,13 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.3
+
+  - Miguel Negrón
+    - [2304cc9] Merge pull request #36 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [f736e85] Pin the CI tools and restrict the workflow token
+
 ## 2.0.2
 
   - Miguel Negrón
