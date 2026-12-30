@@ -1,6 +1,13 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.4
+
+  - Miguel Negrón
+    - [d4e5c97] Merge pull request #40 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [c0bd05a] Update the pinned actions to their Node 24 versions
+
 ## 2.0.3
 
   - Miguel Negrón
