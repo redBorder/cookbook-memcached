@@ -1,6 +1,13 @@
 cookbook-memcached CHANGELOG
 ===============
 
+## 2.0.5
+
+  - Miguel Negrón
+    - [64658e7] Merge pull request #41 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [5028dec] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.0.4
 
   - Miguel Negrón
